@@ -9,7 +9,7 @@
 
 body {
     display: grid;
-    grid-template-rows: auto 50% 20%;
+    grid-template-rows: 25% auto 2%;
     background-color: #000;
 }
 
@@ -17,6 +17,7 @@ header {
     display: flex;
     justify-content: center;
     height: 700px;
+    grid-row: 1;
 }
 
 .video-fundo {
@@ -39,10 +40,13 @@ header {
     opacity: 40%;
 }
 
+
 main {
-    margin-top: 100px;
+    margin-top: 120px;
     box-shadow: 0px -70px 80px 100px rgba(0, 0, 0, 1.00);
     display: grid;
+    height: 100%;
+    grid-row: 2;
 }
 
 main h1 {
@@ -57,49 +61,50 @@ main h1 {
     justify-content: space-between;
 }
 
-.sectionImg{
+.sectionImg {
     width: auto;
     height: auto;
 }
 
 
-.sectionImg img{
-    box-shadow: 0px 0px 64px 5px rgba(10, 84, 255, 0.34); 
+.sectionImg img {
+    box-shadow: 0px 0px 64px 5px rgba(10, 84, 255, 0.34);
     border-radius: 4px;
+    min-width: 200px;
     width: 420px;
     height: 270px;
     opacity: 60%;
+
 }
 
-.sectionImg img:hover{
+.sectionImg img:hover {
     width: 450px;
     height: 290px;
     box-shadow: 0px 0px 64px 5px rgba(10, 84, 255, 0.54);
 }
 
-.containers2{
+.containers2 {
     margin-top: 50px;
     color: white;
     display: grid;
     grid-template-columns: 10% auto 10%;
-    grid-template-rows: repeat(3,1fr);
+    grid-template-rows: repeat(3, 1fr);
 }
 
-.area1{
+.area1 {
     gap: 15px;
     margin-top: 80px;
     grid-row: 1;
     grid-column: 2;
     display: flex;
     box-shadow: 0px 0px 64px 5px rgba(10, 137, 255, 0.34);
-    padding: 5px;
+    padding: 20px;
     border-radius: 5px;
 }
 
-.area2{
+.area2 {
     gap: 15px;
     margin-top: 80px;
-    height: 350px;
     grid-row: 2;
     grid-column: 2;
     display: flex;
@@ -108,30 +113,87 @@ main h1 {
     border-radius: 5px;
 }
 
-.area3{
+.area3 {
     gap: 15px;
     margin-top: 80px;
-    height: 340px;
     grid-row: 3;
     grid-column: 2;
     display: flex;
     box-shadow: 0px 0px 64px 5px rgba(255, 10, 10, 0.34);
     padding: 20px;
     border-radius: 5px;
+    margin-bottom: 50px;
 }
 
-.textoArea{
+.textoArea {
     text-align: justify;
 }
 
-.textoArea h2{
+.textoArea h2 {
     margin-bottom: 20px;
     font-size: 30px;
 }
 
-.textoArea p{
+.textoArea p {
     word-spacing: 3px;
     line-height: 1.5;
     line-break: 1.7;
     font-size: 17px;
+}
+
+.imagens {
+    width: 550px;
+}
+
+
+@media(max-width: 1440px) {
+    body {
+        grid-template-rows: 15% 50% 20%;
+    }
+
+    main {
+        margin-top: 50px;
+    }
+
+    .container1 {
+        margin-top: 30px;
+        padding: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .area1,
+    .area2,
+    .area3 {
+        display: grid;
+        grid-template-rows: auto auto;
+
+    }
+
+    .imgArea {
+        grid-row: 1;
+        justify-self: center;
+    }
+}
+
+@media(max-width: 750px) {
+    .imagens {
+        width: 400px;
+    }
+}
+
+@media(max-width: 550px) {
+    .imagens {
+        width: 300px;
+    }
+
+    .sectionImg img {
+        width: 300px;
+        height: 250px;
+    }
+    .sectionImg img:hover {
+        width: 350px;
+        height: 300px;
+    }
 }
